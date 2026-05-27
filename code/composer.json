@@ -1,0 +1,6 @@
+{
+    "require": {
+        "mongodb/mongodb": "^2.0",
+        "predis/predis": "^2.0"
+    }
+}
